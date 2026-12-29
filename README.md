@@ -92,13 +92,3 @@ Open `http://localhost:5173` in your browser.
 | `GET` / `POST` | `/api/candidates/{id}/feedback` | View or add interview feedback & ratings |
 | `GET` | `/api/stats` | Pipeline counts by stage |
 
-## Pushing This Project to GitHub
-```bash
-cd mini-recruitment-crm
-git init
-git add .
-git commit -m "Initial commit: Mini Recruitment CRM (React, FastAPI, PostgreSQL)"
-git branch -M main
-git remote add origin https://github.com/<your-username>/mini-recruitment-crm.git
-git push -u origin main
-```
